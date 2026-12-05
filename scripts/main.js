@@ -26,6 +26,7 @@
         window.open(url, '_blank', 'noopener');
         status.textContent = 'Открылся Telegram с подготовленным текстом заявки. Отправьте сообщение команде Bitcore.';
     });
+    form.querySelector('button[type="submit"]').disabled = false;
     document.querySelectorAll('[data-contact]').forEach(el => el.addEventListener('click', () => {
         alert('Добавьте официальную ссылку Bitcore на ' + el.dataset.contact + ' перед публикацией сайта.')
     }));
